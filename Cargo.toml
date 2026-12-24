@@ -1,0 +1,62 @@
+[package]
+name = "kit"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.80"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/MortalSyndrome/kit-vcs"
+authors = ["The kit contributors"]
+description = "kit — a small, fast, human-friendly version control system compatible with Git"
+readme = "README.md"
+keywords = ["git", "vcs", "version-control", "tui", "cli"]
+categories = ["command-line-utilities", "development-tools"]
+default-run = "kit"
+
+[[bin]]
+name = "kit"
+path = "src/main.rs"
+
+[lib]
+name = "kit"
+path = "src/lib.rs"
+
+[workspace]
+resolver = "2"
+members = ["crates/kit-core"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+dirs = "7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "1"
+
+[dependencies]
+kit-core = { path = "crates/kit-core" }
+git2 = "0.20"
+clap = { version = "4", features = ["derive", "env", "wrap_help"] }
+ratatui = { version = "0.30", default-features = false, features = ["crossterm"] }
+crossterm = "0.29"
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+chrono.workspace = true
+dirs.workspace = true
+unicode-width = "0.2"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+strip = true
+
+[profile.dev]
+debug = 1

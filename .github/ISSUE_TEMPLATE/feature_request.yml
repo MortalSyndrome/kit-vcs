@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest an improvement or a missing everyday Git workflow for kit.
+title: "feature: "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion! Check `docs/compatibility.md` first — some
+        missing Git features are already documented as intentional limitations.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do, and where does kit get in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the command, TUI action, or behavior you would like.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Workarounds with kit, Git, or other tools.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I checked the documentation and compatibility notes.
+          required: true
+        - label: I searched existing issues and pull requests.
+          required: true

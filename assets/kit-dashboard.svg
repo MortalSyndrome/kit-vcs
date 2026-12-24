@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" role="img" aria-labelledby="title desc">
+  <title id="title">kit dashboard preview</title>
+  <desc id="desc">A dark terminal window showing the kit interactive dashboard with a sky-blue sidebar and an overview of repository status and recent commits.</desc>
+  <defs>
+    <linearGradient id="window" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1420"/>
+      <stop offset="0.55" stop-color="#080d14"/>
+      <stop offset="1" stop-color="#0a1725"/>
+    </linearGradient>
+    <linearGradient id="titlebar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#102033"/>
+      <stop offset="1" stop-color="#0c1724"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#87d7ff"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <style>
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .bold { font-weight: 700; }
+      .dim { fill: #8498aa; }
+      .sky { fill: #87d7ff; }
+      .text { fill: #e2ecf4; }
+      .bright { fill: #fafcff; }
+      .green { fill: #7ed996; }
+      .yellow { fill: #f0c86e; }
+      .red { fill: #f07178; }
+      .orange { fill: #f0a060; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="760" fill="#060b12"/>
+  <circle cx="160" cy="80" r="300" fill="url(#glow)"/>
+  <circle cx="1120" cy="690" r="320" fill="url(#glow)" opacity="0.7"/>
+
+  <!-- Terminal window -->
+  <g filter="url(#shadow)">
+    <rect x="24" y="20" width="1232" height="720" rx="20" fill="url(#window)" stroke="#1d3a55" stroke-width="1.5"/>
+  </g>
+
+  <!-- Title bar -->
+  <path d="M44 20 H1236 A20 20 0 0 1 1256 40 V66 H24 V40 A20 20 0 0 1 44 20 Z" fill="url(#titlebar)"/>
+  <line x1="24" y1="66" x2="1256" y2="66" stroke="#163047" stroke-width="1"/>
+  <circle cx="54" cy="43" r="6.5" fill="#f87171"/>
+  <circle cx="76" cy="43" r="6.5" fill="#fbbf24"/>
+  <circle cx="98" cy="43" r="6.5" fill="#34d399"/>
+  <text x="640" y="48" text-anchor="middle" class="mono" font-size="13" fill="#7e9ab5">kit ui — ~/projects/hello-kit</text>
+  <text x="1228" y="48" text-anchor="end" class="mono" font-size="12" fill="#4f6b84">80×24</text>
+
+  <!-- App header -->
+  <rect x="24" y="67" width="1232" height="42" fill="#0d1621"/>
+  <line x1="24" y1="109" x2="1256" y2="109" stroke="#163047" stroke-width="1"/>
+  <rect x="48" y="77" width="46" height="22" rx="4" fill="#87d7ff"/>
+  <text x="71" y="92" text-anchor="middle" class="mono bold" font-size="13" fill="#080d14">kit</text>
+  <text x="104" y="92" class="mono" font-size="13" fill="#8498aa">v1.0.0</text>
+  <text x="172" y="92" class="mono" font-size="13" fill="#487694">⑂</text>
+  <text x="192" y="92" class="mono bold" font-size="13" fill="#87d7ff">main</text>
+  <text x="232" y="92" class="mono" font-size="13" fill="#f0c86e">@ 3f9a1c2</text>
+  <text x="326" y="92" class="mono" font-size="13" fill="#8498aa">→ origin/main</text>
+  <text x="456" y="92" class="mono" font-size="13" fill="#7ed996">↑1</text>
+  <text x="486" y="92" class="mono bold" font-size="13" fill="#fafcff">Overview</text>
+
+  <!-- Sidebar -->
+  <rect x="40" y="122" width="238" height="560" rx="8" fill="#0b121b" stroke="#487694" stroke-width="1.2"/>
+  <text x="54" y="146" class="mono bold" font-size="13" fill="#87d7ff">Screens</text>
+  <g class="mono" font-size="14">
+    <!-- selected -->
+    <rect x="50" y="158" width="218" height="30" rx="5" fill="#87d7ff"/>
+    <text x="62" y="178" class="bold" fill="#080d14">▸ ◆ Overview</text>
+    <text x="252" y="178" text-anchor="end" class="bold" fill="#080d14">1</text>
+
+    <text x="66" y="210" fill="#e2ecf4">±  Changes</text><text x="252" y="210" text-anchor="end" fill="#8498aa">2</text>
+    <text x="66" y="242" fill="#e2ecf4">≋  Diff</text><text x="252" y="242" text-anchor="end" fill="#8498aa">3</text>
+    <text x="66" y="274" fill="#e2ecf4">✎  Commit</text><text x="252" y="274" text-anchor="end" fill="#8498aa">4</text>
+    <text x="66" y="306" fill="#e2ecf4">⑂  Branches</text><text x="252" y="306" text-anchor="end" fill="#8498aa">5</text>
+    <text x="66" y="338" fill="#e2ecf4">◷  History</text><text x="252" y="338" text-anchor="end" fill="#8498aa">6</text>
+    <text x="66" y="370" fill="#e2ecf4">⇅  Remotes</text><text x="252" y="370" text-anchor="end" fill="#8498aa">7</text>
+    <text x="66" y="402" fill="#e2ecf4">▣  Stash</text><text x="252" y="402" text-anchor="end" fill="#8498aa">8</text>
+    <text x="66" y="434" fill="#e2ecf4">↺  Recovery</text><text x="252" y="434" text-anchor="end" fill="#8498aa">9</text>
+    <text x="66" y="466" fill="#e2ecf4">⚙  Settings</text><text x="252" y="466" text-anchor="end" fill="#8498aa">0</text>
+    <text x="66" y="498" fill="#e2ecf4">?  Help</text><text x="252" y="498" text-anchor="end" fill="#8498aa">?</text>
+  </g>
+  <line x1="54" y1="526" x2="264" y2="526" stroke="#1b3147" stroke-width="1"/>
+  <text x="56" y="552" class="mono" font-size="12" fill="#8498aa">Sky-blue dark theme</text>
+  <text x="56" y="572" class="mono" font-size="12" fill="#8498aa">Mouse + keyboard driven</text>
+  <rect x="56" y="592" width="94" height="24" rx="12" fill="#122b3f" stroke="#22506f" stroke-width="1"/>
+  <text x="103" y="608" text-anchor="middle" class="mono" font-size="11" fill="#87d7ff">safe defaults</text>
+  <text x="56" y="642" class="mono" font-size="11" fill="#48657e">Tab / Shift+Tab cycles screens</text>
+  <text x="56" y="660" class="mono" font-size="11" fill="#48657e">? opens help on every screen</text>
+
+  <!-- Main panel -->
+  <rect x="292" y="122" width="948" height="560" rx="8" fill="#0b121b" stroke="#487694" stroke-width="1.2"/>
+  <text x="312" y="146" class="mono bold" font-size="13" fill="#87d7ff">Overview</text>
+
+  <!-- Repository section -->
+  <g class="mono" font-size="14">
+    <text x="314" y="182" class="bold" fill="#87d7ff">▸ Repository</text>
+    <text x="326" y="208" class="dim">Path</text>
+    <text x="474" y="208" class="text">/home/you/projects/hello-kit</text>
+    <text x="326" y="234" class="dim">Branch</text>
+    <text x="474" y="234" class="text">main at 3f9a1c2</text>
+    <text x="326" y="260" class="dim">State</text>
+    <text x="474" y="260" class="green">clean — no operation in progress</text>
+    <text x="326" y="286" class="dim">Upstream</text>
+    <text x="474" y="286" class="text">origin/main  ·  ↑1 ahead  ↓0 behind</text>
+
+    <line x1="312" y1="306" x2="1220" y2="306" stroke="#14283a" stroke-width="1"/>
+
+    <text x="314" y="334" class="bold" fill="#87d7ff">▸ Working tree</text>
+    <text x="326" y="360" class="dim">Status</text>
+    <text x="474" y="360" class="text">2 staged · 1 unstaged · 1 untracked</text>
+
+    <!-- file rows -->
+    <rect x="326" y="376" width="872" height="28" rx="4" fill="#0f1c29"/>
+    <text x="340" y="395" class="bold green">M</text>
+    <text x="378" y="395" class="text">src/main.rs</text>
+    <text x="1180" y="395" text-anchor="end" class="dim">modified · staged</text>
+
+    <rect x="326" y="408" width="872" height="28" rx="4" fill="#0f1c29"/>
+    <text x="340" y="427" class="bold green">A</text>
+    <text x="378" y="427" class="text">src/dashboard.rs</text>
+    <text x="1180" y="427" text-anchor="end" class="dim">added · staged</text>
+
+    <rect x="326" y="440" width="872" height="28" rx="4" fill="#0f1c29"/>
+    <text x="340" y="459" class="bold yellow">M</text>
+    <text x="378" y="459" class="text">README.md</text>
+    <text x="1180" y="459" text-anchor="end" class="dim">modified · unstaged</text>
+
+    <rect x="326" y="472" width="872" height="28" rx="4" fill="#0f1c29"/>
+    <text x="340" y="491" class="bold red">??</text>
+    <text x="378" y="491" class="text">notes/todo.txt</text>
+    <text x="1180" y="491" text-anchor="end" class="dim">untracked</text>
+
+    <text x="326" y="522" class="dim">Press S to stage everything, U to unstage, C to write a commit.</text>
+
+    <line x1="312" y1="540" x2="1220" y2="540" stroke="#14283a" stroke-width="1"/>
+
+    <text x="314" y="568" class="bold" fill="#87d7ff">▸ Recent commits</text>
+    <text x="326" y="594" class="yellow">3f9a1c2</text>
+    <text x="416" y="594" class="text">Add friendly onboarding hints</text>
+    <text x="690" y="594" class="sky">[main, origin/main]</text>
+    <text x="1218" y="594" text-anchor="end" class="dim">Mortal · 2 minutes ago</text>
+
+    <text x="326" y="620" class="yellow">a71c4e0</text>
+    <text x="416" y="620" class="text">Build the interactive dashboard</text>
+    <text x="1218" y="620" text-anchor="end" class="dim">Mortal · 1 hour ago</text>
+
+    <text x="326" y="646" class="yellow">b208d51</text>
+    <text x="416" y="646" class="text">Initial commit</text>
+    <text x="1218" y="646" text-anchor="end" class="dim">Mortal · yesterday</text>
+
+    <text x="326" y="668" class="dim">H opens the full history explorer.</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="24" y="684" width="1232" height="56" fill="#0b121b"/>
+  <line x1="24" y1="684" x2="1256" y2="684" stroke="#163047" stroke-width="1"/>
+  <text x="48" y="708" class="mono bold" font-size="13" fill="#7ed996">✓ Ready</text>
+  <text x="48" y="728" class="mono" font-size="12" fill="#8498aa">Enter: changes/commit · C: commit · S: stage all · U: unstage all · F: fetch · P: push · L: pull · ?: help · Q: quit</text>
+  <rect x="1138" y="697" width="100" height="24" rx="12" fill="#102436" stroke="#214b69" stroke-width="1"/>
+  <text x="1188" y="713" text-anchor="middle" class="mono" font-size="11" fill="#87d7ff">dark theme</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="kit logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071321"/>
+      <stop offset="1" stop-color="#0b2740"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8be2ff"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)" stroke="#1f4566" stroke-width="4"/>
+  <path d="M68 194 L68 78" stroke="url(#accent)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M78 140 L134 94" stroke="#38bdf8" stroke-width="14" stroke-linecap="round"/>
+  <path d="M78 140 L154 176" stroke="#22d3ee" stroke-width="14" stroke-linecap="round"/>
+  <path d="M134 94 L188 94" stroke="#8be2ff" stroke-width="14" stroke-linecap="round"/>
+  <path d="M154 176 L200 176" stroke="#67e8f9" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="68" cy="78" r="16" fill="#f8fbff"/>
+  <circle cx="188" cy="94" r="13" fill="#8be2ff"/>
+  <circle cx="200" cy="176" r="13" fill="#67e8f9"/>
+</svg>

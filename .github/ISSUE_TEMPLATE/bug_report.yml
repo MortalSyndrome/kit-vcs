@@ -1,0 +1,67 @@
+name: Bug report
+description: Report a reproducible problem with kit or a compatibility issue with Git.
+title: "bug: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve kit. Please search existing issues first and
+        **never paste credentials, tokens, or private keys**. For security
+        issues, use a private GitHub Security Advisory instead.
+  - type: input
+    id: version
+    attributes:
+      label: kit version
+      description: Output of `kit --version`.
+      placeholder: "kit 1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      description: Operating system, architecture, and libgit2 version if known.
+      placeholder: "Linux x86_64, libgit2 1.9.8"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the actual behavior and any error output or exit code.
+      placeholder: "kit exited with code ... and printed ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: Describe the expected behavior, especially if comparing with Git.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include minimal commands or a small repository layout.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: |
+        If safe to share, include output from `kit doctor`, `kit status --json`,
+        or relevant `kit log --json` output. Redact private data first.
+      render: shell
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I removed credentials, tokens, private keys, and sensitive data from this report.
+          required: true
+        - label: I searched existing issues for this problem.
+          required: true
