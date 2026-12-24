@@ -38,7 +38,7 @@ toml = "1"
 
 [dependencies]
 kit-core = { path = "crates/kit-core" }
-git2 = "0.20"
+git2 = "0.22"
 clap = { version = "4", features = ["derive", "env", "wrap_help"] }
 ratatui = { version = "0.30", default-features = false, features = ["crossterm"] }
 crossterm = "0.29"
