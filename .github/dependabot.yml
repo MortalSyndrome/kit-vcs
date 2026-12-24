@@ -9,6 +9,20 @@ updates:
     labels:
       - dependencies
       - rust
+    groups:
+      cargo-minor-patch:
+        patterns:
+          - "*"
+        update-types:
+          - minor
+          - patch
+    ignore:
+      # git2 0.21+ contains breaking API changes. Migrate deliberately
+      # instead of receiving automated major/minor bumps for this crate.
+      - dependency-name: "git2"
+        update-types:
+          - version-update:semver-major
+          - version-update:semver-minor
 
   - package-ecosystem: github-actions
     directory: "/"
@@ -19,3 +33,7 @@ updates:
     labels:
       - dependencies
       - github-actions
+    groups:
+      github-actions:
+        patterns:
+          - "*"
